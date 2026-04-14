@@ -14,13 +14,13 @@ We are pro-market. We are pro-Europe. We believe the floor is non-negotiable.
 
 | Page | What it covers |
 |---|---|
-| [The Numbers](The Numbers) | The €338bn target — where it comes from, what it means |
-| [The European Minimum Basket](The European Minimum Basket) | What must be free, how enforcement works, the Italy problem |
-| [Measure 1 — FTT](Measure 1 — FTT) | Financial Transactions Tax |
-| [Measure 2 — Digital Giants Tax](Measure 2 — Digital Giants Tax) | EU-wide Digital Services Tax |
-| [Measure 3 — Asset-Stripping Levy](Measure 3 — Asset-Stripping Levy) | Job-destruction retroactive levy |
-| [Measure 4 — Wealth Tax](Measure 4 — Wealth Tax) | Pan-European wealth tax on net assets >€10M |
-| [Measure 5 — Structural Funds](Measure 5 — Structural Funds) | Redirect EU cohesion policy with conditionality |
+| [The Numbers](The-Numbers) | The €338bn target — where it comes from, what it means |
+| [The European Minimum Basket](European-Minimum-Basket) | What must be free, how enforcement works, the Italy problem |
+| [Measure 1 — FTT](Measure-1-FTT) | Financial Transactions Tax |
+| [Measure 2 — Digital Giants Tax](Measure-2-Digital-Giants-Tax) | EU-wide Digital Services Tax |
+| [Measure 3 — Asset-Stripping Levy](Measure-3-Asset-Stripping) | Job-destruction retroactive levy |
+| [Measure 4 — Wealth Tax](Measure-4-Wealth-Tax) | Pan-European wealth tax on net assets >€10M |
+| [Measure 5 — Structural Funds](Measure-5-Structural-Funds) | Redirect EU cohesion policy with conditionality |
 
 ---
 
